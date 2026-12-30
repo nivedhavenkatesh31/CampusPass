@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Demo",
+      "email": "demo@example.com",
+      "pass": "demo123"
+    },
+    {
+      "name": "Nivedha",
+      "email": "nivedhavenkatesh31@gmail.com",
+      "pass": "12345678",
+      "id": "gg31zfw9eRU"
+    }
+  ],
+  "logins": [
+    {
+      "userId": "gg31zfw9eRU",
+      "name": "Nivedha",
+      "email": "nivedhavenkatesh31@gmail.com",
+      "time": "12/30/2026, 9:08:01 AM",
+      "id": "sOcedHkm2d0"
+    },
+    {
+      "userId": "gg31zfw9eRU",
+      "name": "Nivedha",
+      "email": "nivedhavenkatesh31@gmail.com",
+      "time": "12/30/2026, 9:09:31 AM",
+      "id": "8rSvGaFtifM"
+    },
+    {
+      "userId": "gg31zfw9eRU",
+      "name": "Nivedha",
+      "email": "nivedhavenkatesh31@gmail.com",
+      "time": "12/30/2026, 9:21:20 AM",
+      "id": "dJbLxyLo3BM"
+    },
+    {
+      "userId": "gg31zfw9eRU",
+      "name": "Nivedha",
+      "email": "nivedhavenkatesh31@gmail.com",
+      "time": "12/30/2026, 1:44:20 PM",
+      "id": "wYX2qt-be8c"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "Hackathon",
+      "category": "technical",
+      "date": "2027-02-10",
+      "venue": "CS Lab",
+      "seats": 2
+    },
+    {
+      "id": "2",
+      "title": "Circuit Design Workshop",
+      "category": "technical",
+      "date": "2027-02-15",
+      "venue": "EEE Lab",
+      "seats": 30
+    },
+    {
+      "id": "3",
+      "title": "Dance Night",
+      "category": "cultural",
+      "date": "2027-02-20",
+      "venue": "Auditorium",
+      "seats": 100
+    },
+    {
+      "id": "4",
+      "title": "Paper Presentation",
+      "category": "technical",
+      "date": "2027-02-24",
+      "venue": "Seminar Hall",
+      "seats": 40
+    },
+    {
+      "id": "5",
+      "title": "Singing Competition",
+      "category": "cultural",
+      "date": "2027-03-02",
+      "venue": "Open Stage",
+      "seats": 50
+    },
+    {
+      "id": "6",
+      "title": "Photography Contest",
+      "category": "cultural",
+      "date": "2027-03-08",
+      "venue": "Campus Garden",
+      "seats": 25
+    },
+    {
+      "id": "7",
+      "title": "Robotics Challenge",
+      "category": "technical",
+      "date": "2027-03-12",
+      "venue": "Workshop Block",
+      "seats": 35
+    }
+  ],
+  "bookings": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
